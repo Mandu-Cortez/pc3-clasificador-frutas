@@ -1,0 +1,38 @@
+{
+  "modelo_final": "cnn",
+  "clases": [
+    "fresa",
+    "mango",
+    "manzana",
+    "naranja",
+    "pina"
+  ],
+  "tam_base": 256,
+  "tam_cnn": 128,
+  "variante_cnn": "A_base",
+  "representacion_tradicional": "COMBINADO",
+  "algoritmo_tradicional": "Random_Forest",
+  "hiperparametros_tradicional": {
+    "clf__max_depth": null,
+    "clf__max_features": "sqrt",
+    "clf__n_estimators": 500
+  },
+  "metricas_prueba": {
+    "tradicional": {
+      "Accuracy_test": 0.6768,
+      "F1_macro_test": 0.6587,
+      "AUC_macro_OvR": 0.9164,
+      "Tamaño_MB": 2.2595,
+      "Inferencia_ms": 63.9791,
+      "F1_macro_CV_o_val": 0.6604
+    },
+    "cnn": {
+      "Accuracy_test": 0.7805,
+      "F1_macro_test": 0.7802,
+      "AUC_macro_OvR": 0.9392,
+      "Tamaño_MB": 7.5079,
+      "Inferencia_ms": 101.8739,
+      "F1_macro_CV_o_val": 0.7695
+    }
+  }
+}
